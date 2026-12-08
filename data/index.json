@@ -1,7 +1,7 @@
 {
   "meta": {
-    "last_synced": "2026-12-07T05:05:05.002Z",
-    "total": 42296,
+    "last_synced": "2026-12-08T08:57:42.874Z",
+    "total": 42335,
     "source": "https://api.twitch.tv/helix/games/top"
   },
   "categories": [
@@ -2364,6 +2364,12 @@
       "igdb_id": "1251"
     },
     {
+      "id": "1245",
+      "name": "The Labyrinth of Time",
+      "box_art_url": "https://static-cdn.jtvnw.net/ttv-boxart/1245_IGDB-{width}x{height}.jpg",
+      "igdb_id": "7670"
+    },
+    {
       "id": "1248",
       "name": "ALF's U.S. Geography",
       "box_art_url": "https://static-cdn.jtvnw.net/ttv-boxart/1248-{width}x{height}.jpg",
@@ -4504,6 +4510,12 @@
       "name": "Pitfall 3D: Beyond the Jungle",
       "box_art_url": "https://static-cdn.jtvnw.net/ttv-boxart/2451_IGDB-{width}x{height}.jpg",
       "igdb_id": "44980"
+    },
+    {
+      "id": "2454",
+      "name": "Frogger's Adventures: The Rescue",
+      "box_art_url": "https://static-cdn.jtvnw.net/ttv-boxart/2454_IGDB-{width}x{height}.jpg",
+      "igdb_id": "3923"
     },
     {
       "id": "2459",
@@ -13806,6 +13818,12 @@
       "igdb_id": "46197"
     },
     {
+      "id": "7772",
+      "name": "People's General",
+      "box_art_url": "https://static-cdn.jtvnw.net/ttv-boxart/7772_IGDB-{width}x{height}.jpg",
+      "igdb_id": "829"
+    },
+    {
       "id": "7773",
       "name": "Bio Menace",
       "box_art_url": "https://static-cdn.jtvnw.net/ttv-boxart/7773_IGDB-{width}x{height}.jpg",
@@ -18850,6 +18868,12 @@
       "name": "Day Trader",
       "box_art_url": "https://static-cdn.jtvnw.net/ttv-boxart/10953_IGDB-{width}x{height}.jpg",
       "igdb_id": "70144"
+    },
+    {
+      "id": "10954",
+      "name": "Rugrats Adventure Game",
+      "box_art_url": "https://static-cdn.jtvnw.net/ttv-boxart/10954_IGDB-{width}x{height}.jpg",
+      "igdb_id": "8089"
     },
     {
       "id": "10963",
@@ -27642,6 +27666,12 @@
       "igdb_id": "5983"
     },
     {
+      "id": "16753",
+      "name": "Sid Meier's Railroads!",
+      "box_art_url": "https://static-cdn.jtvnw.net/ttv-boxart/16753_IGDB-{width}x{height}.jpg",
+      "igdb_id": "10743"
+    },
+    {
       "id": "16764",
       "name": "Chicago 1930 : The Prohibition",
       "box_art_url": "https://static-cdn.jtvnw.net/ttv-boxart/16764_IGDB-{width}x{height}.jpg",
@@ -32772,6 +32802,12 @@
       "igdb_id": "37148"
     },
     {
+      "id": "19527",
+      "name": "Hot Shots Golf: Open Tee 2",
+      "box_art_url": "https://static-cdn.jtvnw.net/ttv-boxart/19527_IGDB-{width}x{height}.jpg",
+      "igdb_id": "21050"
+    },
+    {
       "id": "19528",
       "name": "Gundam Side Story 0079: Rise From the Ashes",
       "box_art_url": "https://static-cdn.jtvnw.net/ttv-boxart/19528_IGDB-{width}x{height}.jpg",
@@ -34950,6 +34986,12 @@
       "igdb_id": "564"
     },
     {
+      "id": "20736",
+      "name": "MorphX",
+      "box_art_url": "https://static-cdn.jtvnw.net/ttv-boxart/20736_IGDB-{width}x{height}.jpg",
+      "igdb_id": "7077"
+    },
+    {
       "id": "20740",
       "name": "Dungeons & Dragons: Tower of Doom",
       "box_art_url": "https://static-cdn.jtvnw.net/ttv-boxart/20740_IGDB-{width}x{height}.jpg",
@@ -35480,7 +35522,7 @@
     {
       "id": "21072",
       "name": "TV Show King",
-      "box_art_url": "https://static-cdn.jtvnw.net/ttv-boxart/21072-{width}x{height}.jpg",
+      "box_art_url": "https://static-cdn.jtvnw.net/ttv-boxart/21072_IGDB-{width}x{height}.jpg",
       "igdb_id": "21825"
     },
     {
@@ -39574,6 +39616,12 @@
       "name": "Cold War Commander",
       "box_art_url": "https://static-cdn.jtvnw.net/ttv-boxart/24490_IGDB-{width}x{height}.jpg",
       "igdb_id": "67982"
+    },
+    {
+      "id": "24496",
+      "name": "Marvelous: Mouhitotsu no Takarajima",
+      "box_art_url": "https://static-cdn.jtvnw.net/ttv-boxart/24496_IGDB-{width}x{height}.jpg",
+      "igdb_id": "15837"
     },
     {
       "id": "24499",
@@ -57984,6 +58032,12 @@
       "igdb_id": "9499"
     },
     {
+      "id": "461459",
+      "name": "Monster Race Okawari",
+      "box_art_url": "https://static-cdn.jtvnw.net/ttv-boxart/461459_IGDB-{width}x{height}.jpg",
+      "igdb_id": "61173"
+    },
+    {
       "id": "461461",
       "name": "Old School",
       "box_art_url": "https://static-cdn.jtvnw.net/ttv-boxart/461461_IGDB-{width}x{height}.jpg",
@@ -60490,6 +60544,12 @@
       "name": "Horizon Shift",
       "box_art_url": "https://static-cdn.jtvnw.net/ttv-boxart/489871_IGDB-{width}x{height}.jpg",
       "igdb_id": "17896"
+    },
+    {
+      "id": "489879",
+      "name": "Zero-4 Champ RR",
+      "box_art_url": "https://static-cdn.jtvnw.net/ttv-boxart/489879-{width}x{height}.jpg",
+      "igdb_id": "60307"
     },
     {
       "id": "489889",
@@ -80376,6 +80436,12 @@
       "igdb_id": "131354"
     },
     {
+      "id": "510188",
+      "name": "Space Mechanic Simulator",
+      "box_art_url": "https://static-cdn.jtvnw.net/ttv-boxart/510188_IGDB-{width}x{height}.jpg",
+      "igdb_id": "90650"
+    },
+    {
       "id": "510192",
       "name": "Unholy",
       "box_art_url": "https://static-cdn.jtvnw.net/ttv-boxart/510192_IGDB-{width}x{height}.jpg",
@@ -92809,7 +92875,7 @@
     },
     {
       "id": "7817431",
-      "name": "Norse: Oath of Blood",
+      "name": "NORSE: Oath of Blood",
       "box_art_url": "https://static-cdn.jtvnw.net/ttv-boxart/7817431_IGDB-{width}x{height}.jpg",
       "igdb_id": "336868"
     },
@@ -101101,7 +101167,7 @@
     },
     {
       "id": "108984653",
-      "name": "Ad Nauseam",
+      "name": "Ad Nauseam: The Wrong Side",
       "box_art_url": "https://static-cdn.jtvnw.net/ttv-boxart/108984653_IGDB-{width}x{height}.jpg",
       "igdb_id": "304201"
     },
@@ -110262,6 +110328,12 @@
       "igdb_id": "33599"
     },
     {
+      "id": "233882891",
+      "name": "Dead Sector",
+      "box_art_url": "https://static-cdn.jtvnw.net/ttv-boxart/233882891_IGDB-{width}x{height}.jpg",
+      "igdb_id": "432719"
+    },
+    {
       "id": "233931298",
       "name": "MOSS: BOOK II",
       "box_art_url": "https://static-cdn.jtvnw.net/ttv-boxart/233931298_IGDB-{width}x{height}.jpg",
@@ -111118,6 +111190,12 @@
       "name": "Rulebound",
       "box_art_url": "https://static-cdn.jtvnw.net/ttv-boxart/244031442-{width}x{height}.jpg",
       "igdb_id": "413492"
+    },
+    {
+      "id": "244100042",
+      "name": "Depression Level 50",
+      "box_art_url": "https://static-cdn.jtvnw.net/ttv-boxart/244100042-{width}x{height}.jpg",
+      "igdb_id": "362878"
     },
     {
       "id": "244116314",
@@ -113070,6 +113148,12 @@
       "igdb_id": "414911"
     },
     {
+      "id": "268330110",
+      "name": "Initial D: The Arcade",
+      "box_art_url": "https://static-cdn.jtvnw.net/ttv-boxart/268330110_IGDB-{width}x{height}.jpg",
+      "igdb_id": "229408"
+    },
+    {
       "id": "268463056",
       "name": "The Engraved Dispatch",
       "box_art_url": "https://static-cdn.jtvnw.net/ttv-boxart/268463056-{width}x{height}.jpg",
@@ -114400,6 +114484,12 @@
       "name": "The Vampire's Bride: A Bride Who Gets Married to Vampdoll",
       "box_art_url": "https://static-cdn.jtvnw.net/ttv-boxart/285753145_IGDB-{width}x{height}.jpg",
       "igdb_id": "334894"
+    },
+    {
+      "id": "285837994",
+      "name": "Underworld Idle",
+      "box_art_url": "https://static-cdn.jtvnw.net/ttv-boxart/285837994_IGDB-{width}x{height}.jpg",
+      "igdb_id": "148982"
     },
     {
       "id": "286026401",
@@ -120976,6 +121066,12 @@
       "name": "OverField",
       "box_art_url": "https://static-cdn.jtvnw.net/ttv-boxart/369404809_IGDB-{width}x{height}.jpg",
       "igdb_id": "306810"
+    },
+    {
+      "id": "369434859",
+      "name": "Beauty Store Tidy Up Together",
+      "box_art_url": "https://static-cdn.jtvnw.net/ttv-boxart/369434859_IGDB-{width}x{height}.jpg",
+      "igdb_id": "431802"
     },
     {
       "id": "369456639",
@@ -130638,6 +130734,12 @@
       "igdb_id": "423854"
     },
     {
+      "id": "495962282",
+      "name": "Get Fit: Women’s Fitness",
+      "box_art_url": "https://static-cdn.jtvnw.net/ttv-boxart/495962282-{width}x{height}.jpg",
+      "igdb_id": "394999"
+    },
+    {
       "id": "496032560",
       "name": "Fantasy Craft",
       "box_art_url": "https://static-cdn.jtvnw.net/ttv-boxart/496032560_IGDB-{width}x{height}.jpg",
@@ -131542,6 +131644,12 @@
       "name": "War Zone Soldier: Battle Royale Shooter",
       "box_art_url": "https://static-cdn.jtvnw.net/ttv-boxart/510095663_IGDB-{width}x{height}.jpg",
       "igdb_id": "273303"
+    },
+    {
+      "id": "510144961",
+      "name": "The Christmas Shift",
+      "box_art_url": "https://static-cdn.jtvnw.net/ttv-boxart/510144961_IGDB-{width}x{height}.jpg",
+      "igdb_id": "433658"
     },
     {
       "id": "510165970",
@@ -134554,6 +134662,12 @@
       "name": "It Lives in the Woods",
       "box_art_url": "https://static-cdn.jtvnw.net/ttv-boxart/551855600_IGDB-{width}x{height}.jpg",
       "igdb_id": "212149"
+    },
+    {
+      "id": "551863622",
+      "name": "Rewinding Cadence",
+      "box_art_url": "https://static-cdn.jtvnw.net/ttv-boxart/551863622_IGDB-{width}x{height}.jpg",
+      "igdb_id": "350187"
     },
     {
       "id": "551919008",
@@ -142554,6 +142668,12 @@
       "igdb_id": "201674"
     },
     {
+      "id": "651949025",
+      "name": "Project Afterfall",
+      "box_art_url": "https://static-cdn.jtvnw.net/ttv-boxart/651949025_IGDB-{width}x{height}.jpg",
+      "igdb_id": "330350"
+    },
+    {
       "id": "652030661",
       "name": "BLOOD MALL: PART II",
       "box_art_url": "https://static-cdn.jtvnw.net/ttv-boxart/652030661_IGDB-{width}x{height}.jpg",
@@ -144106,6 +144226,12 @@
       "name": "Iridio",
       "box_art_url": "https://static-cdn.jtvnw.net/ttv-boxart/672969935-{width}x{height}.jpg",
       "igdb_id": "293885"
+    },
+    {
+      "id": "673184014",
+      "name": "Winter Resort Simulator 3",
+      "box_art_url": "https://static-cdn.jtvnw.net/ttv-boxart/673184014_IGDB-{width}x{height}.jpg",
+      "igdb_id": "427869"
     },
     {
       "id": "673200640",
@@ -147336,6 +147462,12 @@
       "igdb_id": "17321"
     },
     {
+      "id": "714682796",
+      "name": "Life",
+      "box_art_url": "https://static-cdn.jtvnw.net/ttv-boxart/714682796-{width}x{height}.jpg",
+      "igdb_id": "409464"
+    },
+    {
       "id": "714712608",
       "name": "Labyrinth.os",
       "box_art_url": "https://static-cdn.jtvnw.net/ttv-boxart/714712608-{width}x{height}.jpg",
@@ -149038,6 +149170,12 @@
       "name": "Disney's Toy Story",
       "box_art_url": "https://static-cdn.jtvnw.net/ttv-boxart/736691289_IGDB-{width}x{height}.jpg",
       "igdb_id": "289027"
+    },
+    {
+      "id": "736820594",
+      "name": "Novice Dungeon Master",
+      "box_art_url": "https://static-cdn.jtvnw.net/ttv-boxart/736820594_IGDB-{width}x{height}.jpg",
+      "igdb_id": "295100"
     },
     {
       "id": "736849627",
@@ -152664,6 +152802,12 @@
       "igdb_id": "337287"
     },
     {
+      "id": "783745459",
+      "name": "Carpet Daddy",
+      "box_art_url": "https://static-cdn.jtvnw.net/ttv-boxart/783745459_IGDB-{width}x{height}.jpg",
+      "igdb_id": "423913"
+    },
+    {
       "id": "783752868",
       "name": "Hidden Cats in Santa's Realm",
       "box_art_url": "https://static-cdn.jtvnw.net/ttv-boxart/783752868_IGDB-{width}x{height}.jpg",
@@ -152824,6 +152968,12 @@
       "name": "Splatter",
       "box_art_url": "https://static-cdn.jtvnw.net/ttv-boxart/785645599_IGDB-{width}x{height}.jpg",
       "igdb_id": "195877"
+    },
+    {
+      "id": "785733652",
+      "name": "Mik",
+      "box_art_url": "https://static-cdn.jtvnw.net/ttv-boxart/785733652_IGDB-{width}x{height}.jpg",
+      "igdb_id": "262928"
     },
     {
       "id": "785808461",
@@ -154848,6 +154998,12 @@
       "igdb_id": "405471"
     },
     {
+      "id": "811599777",
+      "name": "Retail Empire",
+      "box_art_url": "https://static-cdn.jtvnw.net/ttv-boxart/811599777-{width}x{height}.jpg",
+      "igdb_id": "431596"
+    },
+    {
       "id": "811670766",
       "name": "SpongeBob SquarePants: The Cosmic Shake",
       "box_art_url": "https://static-cdn.jtvnw.net/ttv-boxart/811670766_IGDB-{width}x{height}.jpg",
@@ -155722,6 +155878,12 @@
       "name": "Spidey",
       "box_art_url": "https://static-cdn.jtvnw.net/ttv-boxart/823941323-{width}x{height}.jpg",
       "igdb_id": "245141"
+    },
+    {
+      "id": "824174419",
+      "name": "Tithe and Steel",
+      "box_art_url": "https://static-cdn.jtvnw.net/ttv-boxart/824174419_IGDB-{width}x{height}.jpg",
+      "igdb_id": "433673"
     },
     {
       "id": "824218734",
@@ -168444,6 +168606,12 @@
       "igdb_id": "333567"
     },
     {
+      "id": "1000396716",
+      "name": "Yureishia Eiyuusenki: Chronicle of Arstenia 500",
+      "box_art_url": "https://static-cdn.jtvnw.net/ttv-boxart/1000396716-{width}x{height}.jpg",
+      "igdb_id": "409846"
+    },
+    {
       "id": "1000656761",
       "name": "Oaken Tower",
       "box_art_url": "https://static-cdn.jtvnw.net/ttv-boxart/1000656761_IGDB-{width}x{height}.jpg",
@@ -171600,6 +171768,12 @@
       "igdb_id": "200972"
     },
     {
+      "id": "1043589875",
+      "name": "TO THE GRAVE",
+      "box_art_url": "https://static-cdn.jtvnw.net/ttv-boxart/1043589875_IGDB-{width}x{height}.jpg",
+      "igdb_id": "226458"
+    },
+    {
       "id": "1043615239",
       "name": "RPG Town",
       "box_art_url": "https://static-cdn.jtvnw.net/ttv-boxart/1043615239-{width}x{height}.jpg",
@@ -174670,6 +174844,12 @@
       "name": "The Cat in the Hat: Rainy Day Mayhem",
       "box_art_url": "https://static-cdn.jtvnw.net/ttv-boxart/1088042007_IGDB-{width}x{height}.jpg",
       "igdb_id": "403720"
+    },
+    {
+      "id": "1088148588",
+      "name": "Death and Tactics",
+      "box_art_url": "https://static-cdn.jtvnw.net/ttv-boxart/1088148588_IGDB-{width}x{height}.jpg",
+      "igdb_id": "353364"
     },
     {
       "id": "1088198261",
@@ -177934,6 +178114,12 @@
       "name": "Pets LIVE",
       "box_art_url": "https://static-cdn.jtvnw.net/ttv-boxart/1128241679-{width}x{height}.jpg",
       "igdb_id": "340799"
+    },
+    {
+      "id": "1128247539",
+      "name": "Nacht-sama is quitting being the demon king!",
+      "box_art_url": "https://static-cdn.jtvnw.net/ttv-boxart/1128247539_IGDB-{width}x{height}.jpg",
+      "igdb_id": "262788"
     },
     {
       "id": "1128315345",
@@ -189162,6 +189348,12 @@
       "igdb_id": "235205"
     },
     {
+      "id": "1274097821",
+      "name": "HUMAN",
+      "box_art_url": "https://static-cdn.jtvnw.net/ttv-boxart/1274097821_IGDB-{width}x{height}.jpg",
+      "igdb_id": "133865"
+    },
+    {
       "id": "1274100067",
       "name": "What Happened Here?!",
       "box_art_url": "https://static-cdn.jtvnw.net/ttv-boxart/1274100067-{width}x{height}.jpg",
@@ -191368,6 +191560,12 @@
       "name": "River Runners",
       "box_art_url": "https://static-cdn.jtvnw.net/ttv-boxart/1301002180_IGDB-{width}x{height}.jpg",
       "igdb_id": "384510"
+    },
+    {
+      "id": "1301373076",
+      "name": "Road Maintenance Simulator 2 - Winter Services",
+      "box_art_url": "https://static-cdn.jtvnw.net/ttv-boxart/1301373076_IGDB-{width}x{height}.jpg",
+      "igdb_id": "315612"
     },
     {
       "id": "1301373296",
@@ -202554,6 +202752,12 @@
       "igdb_id": "113211"
     },
     {
+      "id": "1452614634",
+      "name": "Me",
+      "box_art_url": "https://static-cdn.jtvnw.net/ttv-boxart/1452614634-{width}x{height}.jpg",
+      "igdb_id": "432878"
+    },
+    {
       "id": "1452629886",
       "name": "Desta: The Memories Between",
       "box_art_url": "https://static-cdn.jtvnw.net/ttv-boxart/1452629886_IGDB-{width}x{height}.jpg",
@@ -206398,6 +206602,12 @@
       "name": "Cast n Chill",
       "box_art_url": "https://static-cdn.jtvnw.net/ttv-boxart/1507599933_IGDB-{width}x{height}.jpg",
       "igdb_id": "330638"
+    },
+    {
+      "id": "1507829613",
+      "name": "Follow You",
+      "box_art_url": "https://static-cdn.jtvnw.net/ttv-boxart/1507829613_IGDB-{width}x{height}.jpg",
+      "igdb_id": "218129"
     },
     {
       "id": "1507913662",
@@ -213910,6 +214120,12 @@
       "name": "The Stairway 7",
       "box_art_url": "https://static-cdn.jtvnw.net/ttv-boxart/1609231237_IGDB-{width}x{height}.jpg",
       "igdb_id": "295332"
+    },
+    {
+      "id": "1609536139",
+      "name": "Night Stocker",
+      "box_art_url": "https://static-cdn.jtvnw.net/ttv-boxart/1609536139_IGDB-{width}x{height}.jpg",
+      "igdb_id": "420259"
     },
     {
       "id": "1609630759",
@@ -228648,6 +228864,12 @@
       "igdb_id": "290355"
     },
     {
+      "id": "1814677155",
+      "name": "Armorer: Tidy Up the Armory Before Dawn",
+      "box_art_url": "https://static-cdn.jtvnw.net/ttv-boxart/1814677155_IGDB-{width}x{height}.jpg",
+      "igdb_id": "420454"
+    },
+    {
       "id": "1814822415",
       "name": "Hemlock",
       "box_art_url": "https://static-cdn.jtvnw.net/ttv-boxart/1814822415-{width}x{height}.jpg",
@@ -231604,6 +231826,12 @@
       "name": "Arcade Shop Simulator",
       "box_art_url": "https://static-cdn.jtvnw.net/ttv-boxart/1853877229_IGDB-{width}x{height}.jpg",
       "igdb_id": "388791"
+    },
+    {
+      "id": "1854059815",
+      "name": "Childhood Dreams: Jigsaw Puzzle",
+      "box_art_url": "https://static-cdn.jtvnw.net/ttv-boxart/1854059815_IGDB-{width}x{height}.jpg",
+      "igdb_id": "242509"
     },
     {
       "id": "1854097185",
@@ -237130,6 +237358,12 @@
       "name": "Lofi Hip Hop Worlds to Study in",
       "box_art_url": "https://static-cdn.jtvnw.net/ttv-boxart/1926459265_IGDB-{width}x{height}.jpg",
       "igdb_id": "203207"
+    },
+    {
+      "id": "1926469277",
+      "name": "Slots",
+      "box_art_url": "https://static-cdn.jtvnw.net/ttv-boxart/1926469277_IGDB-{width}x{height}.jpg",
+      "igdb_id": "408663"
     },
     {
       "id": "1926504567",
